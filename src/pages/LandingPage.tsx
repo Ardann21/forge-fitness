@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { memo, useState } from 'react';
 import React from 'react';
-import heroBg from '../assets/hero-bg.png';
+import heroBg from '../assets/hero-bg.webp';
 import dumbellVideo from '../assets/dumbellvideo.mp4';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
