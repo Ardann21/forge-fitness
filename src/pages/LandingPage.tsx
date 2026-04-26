@@ -140,7 +140,7 @@ export default function LandingPage() {
       <section className="relative min-h-screen flex items-center pt-32 md:pt-48 overflow-hidden z-10">
         <motion.div 
           style={{ opacity: heroOpacity, scale: heroScale }}
-          className="absolute inset-0 z-0"
+          className="absolute inset-0 z-0 bg-[#080808]"
         >
           <img 
             src={heroBg} 
@@ -148,6 +148,7 @@ export default function LandingPage() {
             className="w-full h-full object-cover opacity-60"
             loading="eager"
             fetchPriority="high"
+            decoding="async"
             referrerPolicy="no-referrer"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#080808] via-[#080808]/60 to-transparent"></div>
@@ -236,6 +237,7 @@ export default function LandingPage() {
                   loop 
                   muted 
                   playsInline
+                  preload="metadata"
                   className="w-full h-full object-cover transition-all duration-1000 group-hover:scale-110 opacity-60 scale-x-[0.95] scale-y-[1.03]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#080808] via-transparent to-transparent opacity-60"></div>

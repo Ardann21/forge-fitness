@@ -128,10 +128,12 @@ export default function TrainingPage() {
                 className="group relative"
               >
                 <div className="aspect-[4/5] overflow-hidden mb-8 relative border border-neutral-900 group-hover:border-orange-600/50 transition-all duration-500">
-                   <img 
+                    <img 
                     src={discipline.image} 
                     alt={discipline.title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale hover:grayscale-0 opacity-80 group-hover:opacity-100"
+                    loading="lazy"
+                    decoding="async"
                     referrerPolicy="no-referrer"
                    />
                    <div className="absolute inset-0 bg-gradient-to-t from-[#080808] to-transparent"></div>

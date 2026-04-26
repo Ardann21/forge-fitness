@@ -178,6 +178,8 @@ export default function EquipmentPage() {
                         src={cat.image} 
                         alt={cat.title}
                         className="w-full aspect-[16/9] object-cover grayscale opacity-90 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-700"
+                        loading="lazy"
+                        decoding="async"
                         referrerPolicy="no-referrer"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#080808] to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
@@ -207,6 +209,8 @@ export default function EquipmentPage() {
                       src={item.image} 
                       alt="" 
                       className="w-full h-full object-cover grayscale" 
+                      loading="lazy"
+                      decoding="async"
                       referrerPolicy="no-referrer"
                     />
                   </div>
