@@ -398,12 +398,7 @@ export default function LandingPage() {
             )}
           </div>
           
-          <button 
-            onClick={() => setIsOpen(false)}
-            className="absolute top-6 right-6 text-neutral-800 hover:text-orange-600 transition-colors"
-          >
-            <X className="w-6 h-6" />
-          </button>
+
         </DialogContent>
       </Dialog>
     </>
